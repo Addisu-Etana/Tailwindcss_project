@@ -2,7 +2,7 @@ This is a practice project on Tailwindcss utility-first CSS framework that allow
 
  ## Author
 
-- **Addisu-Etana** (@Addisu) - 
+- **Addisu-Etana** - 
 
   [<img src="https://img.shields.io/badge/Twitter-1DA1F2.svg?&style=plastic&logo=twitter&logoColor=white"/>](https://x.com/addisu_etana)
   [<img src="https://img.shields.io/badge/Linkedin-0A66C2.svg?&style=plastic&logo=linkedin&logoColor=white"/>](https://www.linkedin.com/in/addisu-etana-117258252/)
